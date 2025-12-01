@@ -1,0 +1,11 @@
+Control flow and if-else:
+Control flow decides which code runs next. If-else checks conditions.
+Example:
+let n = 5;
+if (n > 0) {
+  console.log('positive');
+} else if (n < 0) {
+  console.log('negative');
+} else {
+  console.log('zero');
+}

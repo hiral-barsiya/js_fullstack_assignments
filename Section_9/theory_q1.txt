@@ -1,0 +1,2 @@
+JavaScript events:
+Events are actions (clicks, load, input). JavaScript listens for events to run code when they happen.

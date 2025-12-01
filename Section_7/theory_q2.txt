@@ -1,0 +1,7 @@
+push, pop, shift, unshift:
+- push(value): add to end.
+- pop(): remove from end and return it.
+- shift(): remove first element and return it.
+- unshift(value): add to start.
+Example:
+fruits.push('date'); fruits.shift();

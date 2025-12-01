@@ -1,0 +1,5 @@
+Selection methods:
+- getElementById('id'): returns one element by id.
+- getElementsByClassName('cls'): returns live HTMLCollection of elements.
+- querySelector(selector): returns first element matching CSS selector.
+querySelectorAll returns all matching elements.

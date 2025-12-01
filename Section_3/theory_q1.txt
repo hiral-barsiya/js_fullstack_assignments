@@ -1,0 +1,9 @@
+Types of operators:
+- Arithmetic: + - * / % (mod)
+- Assignment: =, +=, -=, *=, /=
+- Comparison: ==, ===, !=, !==, >, <, >=, <=
+- Logical: && (and), || (or), ! (not)
+
+Examples:
+let a = 5 + 2; // 7
+let equal = (a == "7"); // true because == does type coercion

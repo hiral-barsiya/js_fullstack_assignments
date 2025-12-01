@@ -1,0 +1,7 @@
+What are functions?
+Functions are reusable blocks of code that perform tasks. You can pass inputs (parameters) and return outputs.
+Syntax (declaration):
+function add(x, y) {
+  return x + y;
+}
+Call: add(2,3);

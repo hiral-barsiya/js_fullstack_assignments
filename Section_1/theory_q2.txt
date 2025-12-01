@@ -1,0 +1,5 @@
+How is JavaScript different from Python or Java?
+- Runs in the browser (Python/Java do not run in browser by default).
+- JavaScript is dynamically typed (no need to declare types), like Python; Java is statically typed.
+- JavaScript has first-class functions and prototype-based objects; Java uses classes, Python uses class-based OOP.
+- Ecosystem differences: npm for JS, pip for Python, Maven/Gradle for Java.

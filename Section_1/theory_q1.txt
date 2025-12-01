@@ -1,0 +1,7 @@
+What is JavaScript?
+JavaScript is a programming language used mainly in web browsers to make web pages interactive. 
+It can change page content, respond to user actions, and communicate with servers.
+Role in web development:
+- Runs in the browser to make pages dynamic (animations, forms, games).
+- Works with HTML (structure) and CSS (style).
+- Can be used on the server (Node.js) for backend tasks.

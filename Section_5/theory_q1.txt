@@ -1,0 +1,9 @@
+Types of loops:
+- for: repeat with a counter.
+  for (let i=0;i<5;i++) { ... }
+- while: repeat while condition true.
+  while (condition) { ... }
+- do-while: run body once then check condition.
+  do { ... } while (condition);
+
+Each is useful depending on how you control repetition.

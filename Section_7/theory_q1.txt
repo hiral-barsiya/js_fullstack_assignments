@@ -1,0 +1,3 @@
+Arrays:
+An array holds a list of values in order. Declare:
+let fruits = ['apple', 'banana', 'cherry'];

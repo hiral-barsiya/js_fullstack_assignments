@@ -1,0 +1,5 @@
+Error handling:
+try { ... } catch (err) { ... } finally { ... }
+- try: code that may throw errors
+- catch: handles the error object
+- finally: runs regardless of error for cleanup

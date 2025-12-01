@@ -1,0 +1,5 @@
+Access and update properties:
+- Dot notation: car.brand
+- Bracket notation: car['model']
+Update: car.year = 2021
+Add property: car.color = 'red'

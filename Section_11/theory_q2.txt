@@ -1,0 +1,2 @@
+Example setTimeout 2s:
+setTimeout(function() { console.log('2 seconds passed'); }, 2000);

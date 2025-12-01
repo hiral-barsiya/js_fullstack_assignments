@@ -1,0 +1,9 @@
+Switch statement:
+Switch compares a value against many cases and runs the matching block.
+Use switch when you check the same variable against many constant values.
+Example:
+switch(day) {
+  case 1: console.log('Monday'); break;
+  case 2: console.log('Tuesday'); break;
+  default: console.log('Invalid');
+}

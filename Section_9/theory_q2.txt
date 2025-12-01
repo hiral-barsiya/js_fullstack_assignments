@@ -1,0 +1,4 @@
+addEventListener():
+Attaches an event handler to an element.
+element.addEventListener('click', function() { ... });
+This keeps HTML and JS separate and allows multiple handlers.

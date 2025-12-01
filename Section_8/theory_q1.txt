@@ -1,0 +1,4 @@
+Objects:
+Objects store key-value pairs. Example:
+let car = {brand: 'Toyota', model: 'Corolla', year: 2020};
+Objects are unordered and can hold different types. Arrays are ordered lists.

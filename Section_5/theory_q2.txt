@@ -1,0 +1,3 @@
+Difference between while and do-while:
+- while checks condition before running the loop body (may run 0 times).
+- do-while runs body once before checking (runs at least once).

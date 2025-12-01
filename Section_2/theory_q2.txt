@@ -1,0 +1,9 @@
+Data types in JavaScript (simple examples):
+- String: text -> "hello"
+- Number: 123 or 12.5
+- Boolean: true or false
+- Null: an explicit empty value -> null
+- Undefined: a variable declared but not given a value -> undefined
+- Object: collection of key-value pairs -> {name: "A"}
+- Array: list -> [1,2,3]
+- Symbol and BigInt (advanced)

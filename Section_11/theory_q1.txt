@@ -1,0 +1,4 @@
+setTimeout and setInterval:
+- setTimeout(fn, ms): run fn once after ms milliseconds.
+- setInterval(fn, ms): run fn regularly every ms milliseconds.
+Use clearTimeout/clearInterval to stop them.

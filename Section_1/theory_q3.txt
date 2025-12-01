@@ -1,0 +1,7 @@
+Use of <script> tag in HTML:
+- The <script> tag tells the browser to run JavaScript code.
+- Inline script: <script>console.log('hi')</script>
+- External file: <script src="script.js"></script>
+Link external JS file:
+1. Put script.js in same folder.
+2. In HTML: <script src="script.js"></script> placed before </body> or in <head> with defer attribute.

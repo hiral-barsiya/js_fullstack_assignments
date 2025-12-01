@@ -1,0 +1,5 @@
+Parameters and return values:
+- Parameters are inputs inside parentheses.
+- return sends a value back to caller.
+Example:
+function greet(name) { return 'Hello, ' + name; }

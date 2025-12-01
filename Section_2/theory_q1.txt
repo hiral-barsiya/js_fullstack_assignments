@@ -1,0 +1,7 @@
+What are variables in JavaScript?
+Variables store values (like text or numbers) so you can use them later.
+Declare with:
+- var name = "Alice";   // function-scoped, older style
+- let age = 20;        // block-scoped, preferred for changeable values
+- const PI = 3.14;     // block-scoped, cannot be reassigned
+Use let for most cases, const when value shouldn't change.

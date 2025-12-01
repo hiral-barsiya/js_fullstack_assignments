@@ -1,0 +1,2 @@
+Why important:
+Prevents app crash, gives user-friendly messages, and allows recovery or cleanup.

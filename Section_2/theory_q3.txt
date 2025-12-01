@@ -1,0 +1,6 @@
+Difference between undefined and null:
+- undefined means a variable has been declared but not assigned any value yet.
+- null is an assignment value that represents 'no value' or 'empty'.
+Example:
+let x;       // x is undefined
+let y = null; // y is null

@@ -1,0 +1,3 @@
+DOM:
+DOM is a tree representation of HTML elements that JavaScript can read and modify.
+JavaScript interacts with the DOM to change content, attributes, styles.

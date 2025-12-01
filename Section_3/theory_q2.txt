@@ -1,0 +1,4 @@
+Difference between == and ===:
+- == compares values with type conversion (coercion). Example: 5 == '5' is true.
+- === compares both value and type (strict). Example: 5 === '5' is false.
+Prefer === for predictable results.
